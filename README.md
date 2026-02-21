@@ -1,0 +1,5 @@
+# Java Neural Net
+
+This was a fun simple neural network designed in Java. It's a standard convolutional model, and it trains to learn simple data correlations. Most of my network experience before this was in Python, so I thought it would be more interesting to implement one closer to hardware. Data is read from a [dump file](./dump.txt), and upon running the compiled program, statistics of the model's accuracy are given. It's not a very user friendly project, it was simply for me to try and implement something with my own research skills, and get some more data about it.
+
+More information about the dump file; it represents images encoded in binary, with `xo -> {1, 0}`. The data is `double[5][64]`, and each `-` represents a new row in the data. Data is randomly sampled to form testing data to train the network, and the rest of the data is used for application once training is complete. Training and final evaluation data is kept separate to avoid the network exclusively learning the training data, and no actual patterns.
